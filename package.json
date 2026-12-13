@@ -25,10 +25,10 @@
 		"formatter"
 	],
 	"dependencies": {
-		"@wasm-fmt/runtime": "0.1.0"
+		"@wasm-fmt/runtime": "0.2.1"
 	},
 	"devDependencies": {
-		"@wasm-fmt/bindgen": "0.1.0"
+		"@wasm-fmt/bindgen": "0.2.1"
 	},
 	"scripts": {
 		"build:bindings": "wasm-fmt-bindgen"
@@ -66,7 +66,12 @@
 			"types": "./taplo_fmt_vite.d.ts",
 			"default": "./taplo_fmt_vite.js"
 		},
+		"./factory": {
+			"types": "./taplo_fmt_factory.d.ts",
+			"default": "./taplo_fmt_factory.js"
+		},
 		"./wasm": "./taplo_fmt_bg.wasm",
+		"./component": "./taplo_fmt.component.wasm",
 		"./package.json": "./package.json",
 		"./*": "./*"
 	},

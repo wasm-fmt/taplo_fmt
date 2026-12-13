@@ -7,7 +7,8 @@
 		"./esm": "./taplo_fmt_esm.js",
 		"./node": "./taplo_fmt_node.js",
 		"./bundler": "./taplo_fmt.js",
-		"./web": "./taplo_fmt_web.js"
+		"./web": "./taplo_fmt_web.js",
+		"./factory": "./taplo_fmt_factory.js"
 	},
 	"publish": {
 		"include": [
