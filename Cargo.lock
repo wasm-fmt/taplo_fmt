@@ -556,7 +556,7 @@ dependencies = [
 
 [[package]]
 name = "taplo_fmt"
-version = "0.2.5"
+version = "0.3.0"
 dependencies = [
  "getrandom 0.4.4",
  "insta",
